@@ -1,0 +1,7 @@
+interface:
+  display_name: "Feishu Report"
+  short_description: "通过缓存登录态与模板自动提交飞书日报、周报、月报等汇报"
+  default_prompt: "Use $feishu-report to register a Feishu report URL, capture login state, and submit a report."
+
+policy:
+  allow_implicit_invocation: true
